@@ -1,22 +1,7 @@
-# 纸栖 Papera
+# Little Things
 
-**KOReader 阅读桌面美化与阅读体验增强插件**
+A small space for experiments with files, builds, and release automation.
 
-纸栖为电子阅读设备提供可定制的阅读桌面、书架视图和阅读辅助工具，在保留 KOReader 原生阅读能力的基础上，改善日常阅读与书籍管理体验。
+Nothing to install at the moment.
 
-## 功能
-
-- 个性化阅读桌面与快捷入口
-- 书架、封面及本地书籍管理
-- 阅读工具栏、阅读统计及批注辅助
-- 适配墨水屏的界面布局及交互
-
-部分扩展功能需要联网、第三方服务支持及用户授权。实际可用功能取决于设备、KOReader 版本及服务条件。纸栖是非官方社区项目。
-
-## 下载
-
-本仓库为纸栖的公开发行入口。目前尚未发布新品牌安装包，正式发布后可在 [Releases](https://github.com/miumiupy98-art/papera/releases) 下载对应版本。
-
-## 许可证
-
-软件采用 AGPL-3.0-only 许可证。发行时须提供相应的许可证、原作者版权、第三方授权声明及对应源码。
+Any materials distributed here remain subject to their applicable licenses and notices.
